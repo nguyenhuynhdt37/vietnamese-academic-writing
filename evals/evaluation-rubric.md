@@ -1,4 +1,4 @@
-# Hai thang điểm độc lập (chuẩn khắt khe v7)
+# Hai thang điểm độc lập (chuẩn khắt khe v8)
 
 Mỗi thang độc lập có ba thành phần nguyên, tổng tối đa 10. Người chấm văn phong chỉ xem đề và mẫu chuẩn. Người chấm khoa học chỉ xem đề và dữ liệu của đề. Hai bên chấm tách biệt hoàn toàn, không biết tên phiên bản, không xem phiếu của nhau và **không cộng hai thang thành một điểm chung**. Lỗi nặng ở một thang không được bù bằng điểm cao ở thang kia.
 

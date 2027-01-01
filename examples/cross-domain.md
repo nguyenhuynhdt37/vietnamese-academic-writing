@@ -74,7 +74,7 @@ Chỉ cần đối chiếu hai phép đo. Nếu mục đích là giải thích c
 
 **Bản viết**
 
-> Các nghiên cứu hiện có chưa thống nhất về tác động của mô hình học trực tuyến kết hợp. Nếu khảo sát của nhóm A (2022) tại 18 trường nội đô cho rằng mô hình này giúp giảm áp lực thời khóa biểu, thì nghiên cứu của nhóm B (2024) tại 12 trường vùng ven lại ghi nhận tình trạng gia tăng chênh lệch tiếp cận thiết bị giữa các nhóm học sinh. Do hai nghiên cứu khác nhau về địa bàn khảo sát và bộ công cụ đo lường, hiện chưa đủ cơ sở để khái quát một xu hướng chung cho toàn hệ thống.
+> Các nghiên cứu hiện có chưa thống nhất về tác động của mô hình học trực tuyến kết hợp. Nếu khảo sát của nhóm A (2022) tại 18 trường nội đô cho rằng mô hình này giúp giảm áp lực thời khóa biểu, thì nghiên cứu của nhóm B (2024) tại 12 trường vùng ven lại ghi nhận tình trạng gia tăng chênh lệch tiếp cận thiết bị giữa các nhóm học sinh. Do hai nghiên cứu khác nhau về địa bàn khảo sát và bộ công cụ đo lường, tư liệu hiện có chưa đủ cơ sở để khái quát một xu hướng chung cho toàn hệ thống.
 
 Tách rõ nhận định của từng nguồn (*cho rằng*, *ghi nhận*), đối chiếu trên cùng cấu trúc *Nếu… thì…* và chốt giới hạn cụ thể ở câu kết thay vì hòa giải giả tạo.
 

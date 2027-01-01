@@ -36,7 +36,7 @@ Giữ được quan hệ tập thể mà không tự thêm thẩm quyền quyế
 
 **Sau**
 
-> Mặc dù cả ba cơ sở đã đưa hệ thống mới vào sử dụng, hiện chưa đủ căn cứ để xác định thời gian chờ đã được rút ngắn đến mức nào.
+> Mặc dù cả ba cơ sở đã đưa hệ thống mới vào sử dụng, tư liệu hiện có chưa đủ căn cứ để xác định thời gian chờ đã được rút ngắn đến mức nào.
 
 Giữ giới hạn của kết luận khi chuyển vị trí của hai vế.
 
