@@ -68,4 +68,4 @@ Thay vì tóm tắt bề mặt, mỗi phiếu khai thác giữ dung lượng g�
    python3 scripts/source_index.py verify-quotes <ban_thao.txt> --cache .source-cache
    ```
    Bất kỳ câu trích trong ngoặc kép nào báo `UNMATCHED` phải được đối chiếu lại bằng `search` và sửa khớp 100% nguyên văn trước khi gửi người dùng.
-4. **Trình bày gọn:** Khi người dùng yêu cầu viết đoạn/mục nghiên cứu, trả trực tiếp văn bản hoàn chỉnh kèm chú thích nguồn theo đúng quy cách người dùng yêu cầu (không đổ toàn bộ phiếu khai thác ra câu trả lời trừ khi người dùng hỏi xem bảng phân tích tư liệu).
+4. **Trình bày gọn & xử lý mục dài (> 8 đoạn):** Khi người dùng yêu cầu viết hoặc *"hoàn thiện"* cả một mục dài (nhiều tiểu mục như `2.2.1`, `2.2.2`…), xử lý lần lượt từng tiểu mục để giữ trọn mạch ý, số liệu và toàn bộ số chú thích `[1], [2]…` (tuyệt đối không rút gọn thành bản tóm tắt). Trả trực tiếp văn bản hoàn chỉnh kèm chú thích nguồn theo đúng quy cách người dùng yêu cầu (chỉ ghi thêm cuối bài vài dòng `[Gợi ý bổ sung tư liệu: ...]` nếu phát hiện đoạn còn thiếu căn cứ; không đổ toàn bộ phiếu khai thác ra câu trả lời trừ khi người dùng hỏi xem).

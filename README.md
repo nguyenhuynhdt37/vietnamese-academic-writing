@@ -1,6 +1,15 @@
 # Vietnamese Academic Writing (`vietnamese-academic-writing`)
 
-Agent skill viết, biên tập, **khai thác sâu đa tài liệu nguồn (có bộ nhớ đệm chống đọc lặp)** và phản biện văn phong nghiên cứu khoa học tiếng Việt theo chuẩn **Agent Skills** (Progressive Disclosure), phát triển qua 9 thế hệ kiểm thử ẩn danh (`v1.0.0 → v9.0.0`).
+Agent skill viết, biên tập, **khai thác sâu đa tài liệu nguồn (có bộ nhớ đệm chống đọc lặp)** và phản biện văn phong nghiên cứu khoa học tiếng Việt theo chuẩn **Agent Skills** (Progressive Disclosure), phát triển qua 9 thế hệ kiểm thử ẩn danh (`v1.0.0 → v9.1.0`).
+
+## Cách dùng nhanh (không cần nhớ lệnh kỹ thuật)
+
+1. **Nhờ Agent cài 1 lần:** Dán link repo này và nhắn: *"Tải và cài skill `vietnamese-academic-writing` từ repo này (giữ `SKILL.md`, `scripts/`, `agents/`, `corpus/`, `editorial/`, `evals/`, `examples/`, `references/`)."*
+2. **Dùng hằng ngày bằng câu tự nhiên:** Chỉ cần đính kèm file/thư mục tài liệu hoặc dán bản nháp rồi nhắn:
+   - *"Dùng skill `vietnamese-academic-writing` hoàn thiện mục 2.2 giúp mình"*
+   - *"Dùng skill `vietnamese-academic-writing` viết tiểu mục 2.3 từ thư mục tài liệu này"*
+   - *"Dùng skill `vietnamese-academic-writing` chỉ sửa nhẹ câu chữ đoạn này, không thêm ý"*
+   Skill tự nhận diện khi nào cần chạy bộ nhớ đệm `.source-cache/` chống đọc lặp, tự chia mục dài (> 8 đoạn) để không làm rơi chú thích, và đánh dấu `[Gợi ý bổ sung tư liệu: ...]` cho phần thiếu chứng cứ thay vì tự bịa.
 
 ## Hai chế độ làm việc (tối ưu ngữ cảnh & token)
 
@@ -15,7 +24,7 @@ Agent skill viết, biên tập, **khai thác sâu đa tài liệu nguồn (có 
 
 ```text
 .
-├── SKILL.md                   # Hướng dẫn lõi (v9.0.0 — Progressive Disclosure 2 chế độ)
+├── SKILL.md                   # Hướng dẫn lõi (v9.1.0 — Progressive Disclosure + Auto-Pilot lệnh ngắn)
 ├── scripts/
 │   └── source_index.py        # Lập chỉ mục SHA-256, đọc .docx/bảng/footnote, cache phiếu & verify-quotes
 ├── agents/                    # Cấu hình nhận diện skill (Codex / OpenAI)
@@ -26,7 +35,7 @@ Agent skill viết, biên tập, **khai thác sâu đa tài liệu nguồn (có 
 ├── evals/                     # Bộ tình huống kiểm thử & 2 thang chấm độc lập
 ├── analysis/                  # Phân tích 12 tầng & tài liệu tách chuyên ngành ASEAN
 ├── history/                   # Lịch sử báo cáo, CSV điểm và dữ liệu kiểm thử ẩn danh v2–v9 + Holdout
-├── releases/                  # Gói phát hành .zip từ v1.0.0 đến v9.0.0
+├── releases/                  # Gói phát hành .zip từ v1.0.0 đến v9.1.0
 ├── CHANGELOG.md
 └── README.md
 ```
@@ -61,4 +70,4 @@ Chi tiết tại [`history/kiem-thu-holdout-v8/so-sanh.md`](history/kiem-thu-hol
   ```bash
   git clone https://github.com/nguyenhuynhdt37/vietnamese-academic-writing.git ~/.codex/skills/vietnamese-academic-writing
   ```
-- **Hoặc tải trực tiếp gói cài sẵn:** [`releases/vietnamese-academic-writing-v9.zip`](releases/vietnamese-academic-writing-v9.zip) (upload trực tiếp làm Claude Skill hoặc giải nén vào `~/.codex/skills/`).
+- **Hoặc tải trực tiếp gói cài sẵn:** [`releases/vietnamese-academic-writing-v9.1.zip`](releases/vietnamese-academic-writing-v9.1.zip) (upload trực tiếp làm Claude Skill hoặc giải nén vào `~/.codex/skills/`).

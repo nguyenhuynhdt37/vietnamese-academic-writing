@@ -2,17 +2,21 @@
 name: vietnamese-academic-writing
 description: Soạn, biên tập, khai thác sâu tài liệu nguồn và nhận xét văn phong học thuật tiếng Việt theo giọng tác giả. Dùng cho luận văn, luận án, bài nghiên cứu khi cần biên tập đoạn, đọc sâu nhiều tài liệu (.docx/.pdf/.txt) có bộ nhớ đệm chống đọc lặp, khái quát luận điểm từ chứng cứ, đối chiếu giai đoạn hoặc viết tiểu kết.
 metadata:
-  version: "9.0.0"
+  version: "9.1.0"
 ---
 
 # Văn phong học thuật tiếng Việt
 
 Làm rõ điều tác giả rút ra từ tư liệu, căn cứ cho phép nhận xét và ranh giới hiệu lực của nhận xét ấy. Giữ giọng học thuật điềm tĩnh, trang trọng, súc tích và tự nhiên theo mạch công trình hiện tại. Khi chỉ yêu cầu sửa chữ hoặc nhận xét, giữ đúng giới hạn đó.
 
-## Chọn chế độ làm việc (tiết kiệm ngữ cảnh)
+## Chọn chế độ làm việc & Xử lý lệnh ngắn tự nhiên (tiết kiệm ngữ cảnh)
 
-- **Chế độ A · Biên tập / viết từ dữ kiện ngắn đã cung cấp:** Chạy thẳng quy trình 3 lượt bên dưới (chỉ mở [câu mẫu theo chức năng](corpus/approved-sentences.md) khi cần; **không** nạp `source-mining.md` hay chạy script lập chỉ mục).
-- **Chế độ B · Khai thác sâu tài liệu (khi người dùng cung cấp 1 hoặc nhiều tệp `.docx`, `.pdf`, `.txt`, `.md`, văn kiện, bảng số liệu hoặc bản thảo dài):** Mở [quy trình khai thác sâu & chống đọc lặp](references/source-mining.md) và dùng `scripts/source_index.py` với bộ nhớ đệm `.source-cache/`. Tuyệt đối không đọc lại toàn văn tài liệu đã lập chỉ mục và không đổi mã băm (SHA-256); ưu tiên đọc phiếu khai thác đã lưu trong `.source-cache/notes/`, chỉ tra cứu hoặc đọc đúng khoảng mục chưa đọc, rồi viết theo 4 nguyên tắc bên dưới và chạy `verify-quotes` kiểm trích dẫn nguyên văn trước khi trả bài.
+Người dùng không cần nhớ tên chế độ hay tên lệnh kỹ thuật — chỉ cần nhắn tự nhiên (ví dụ: *"hoàn thiện mục 2.2"*, *"sửa đoạn này"*, *"viết mục 2.3 từ các file này"*), agent tự chọn luồng phù hợp:
+
+- **Chưa gửi file hay văn bản:** hỏi lại đúng 1 câu ngắn xin bản nháp (và thư mục tài liệu nguồn nếu có).
+- **Chế độ A · Biên tập / viết từ đoạn ngắn hoặc bản nháp đơn lẻ (không kèm tài liệu nguồn mới):** Chạy thẳng quy trình 3 lượt bên dưới (chỉ mở [câu mẫu theo chức năng](corpus/approved-sentences.md) khi cần; **không** nạp `source-mining.md` hay chạy script). Tuyệt đối không tự bịa thêm sự kiện, số liệu hay chú thích ngoài bản nháp; giữ nguyên 100% lời trích và số chú thích `[1], [2]`; chỗ nào lập luận thiếu dẫn chứng thì chỉ ghi chú gọn cuối bài dạng `[Gợi ý bổ sung tư liệu: ...]`.
+- **Chế độ B · Có 1 hoặc nhiều tệp dài / tài liệu nguồn (`.docx`, `.pdf`, `.txt`, `.md`, bảng số liệu, thư mục tham khảo):** Tự động mở [quy trình khai thác sâu & chống đọc lặp](references/source-mining.md) và chạy ngầm `scripts/source_index.py` với bộ nhớ đệm `.source-cache/` trong dự án. Không đọc lại toàn văn tài liệu đã lập chỉ mục và không đổi mã băm (SHA-256); ưu tiên dùng `show-notes` chọn lọc đúng nguồn liên quan, chỉ đọc phần chưa đọc, viết theo 4 nguyên tắc bên dưới và chạy `verify-quotes` kiểm trích dẫn nguyên văn trước khi trả bài.
+- **Mục dài nhiều trang (> 8 đoạn, ví dụ cả mục `2.2`):** Tự chia xử lý lần lượt từng tiểu mục (`2.2.1`, `2.2.2`…) để bảo toàn đầy đủ nội dung, số liệu, lời trích và toàn bộ số chú thích — tuyệt đối không tóm tắt rút gọn hay làm rơi chú thích.
 
 ## Bốn nguyên tắc cốt lõi
 
