@@ -33,6 +33,19 @@ Agent skill viết, biên tập và phản biện văn phong nghiên cứu khoa 
 
 Xem toàn bộ 40 đoạn, nhận xét giám khảo và tiến trình 3 vòng tinh chỉnh tại [`history/kiem-thu-v8/so-sanh.md`](history/kiem-thu-v8/so-sanh.md).
 
+## Kiểm chứng Holdout 100% mới (`H01–H12`, khóa cứng `v8.2.0`)
+
+Để loại trừ nguy cơ học tủ (overfit) trên tập phát triển, `v8.2.0` (giữ nguyên không chỉnh sửa) được chấm ẩn danh trên **12 đề hoàn toàn mới** phủ 8 dạng viết học thuật (khử giọng AI, dẫn nhập mục, phân tích văn kiện, đối chiếu 2 giai đoạn, số liệu 2 chiều, câu dài + nhượng bộ y tế, tiểu kết 3 đoạn ASEAN, tổng quan trái chiều, sửa nhẹ cục bộ, phân tầng thẩm quyền pháp lý, phê phán sử liệu, thực nghiệm kỹ thuật — 4 giám khảo độc lập, 192 lượt chấm):
+
+| Phiên bản | Thang 1 · Văn phong chuẩn (0–10) | Thang 2 · Chất lượng khoa học (0–10) | Đối đầu với `v8.2.0` (VP / KH) |
+|---|---:|---:|---|
+| **v8.2.0 (khóa cứng)** | **8,625 (#1)** | **9,875 (#1)** | **10/12 bài đạt 10/10 Khoa học** |
+| v7.0.0 | 7,708 (#2) | 9,375 (#4) | Thua `v8.2.0`: 8–1–3 VP · 7–4–1 KH |
+| Không dùng skill | 7,417 (#3) | 9,417 (#3) | Thua `v8.2.0`: 8–1–3 VP · 5–7–0 KH |
+| v4.0.1 | 7,125 (#4) | 9,667 (#2) | Thua `v8.2.0`: 9–2–1 VP · 4–7–1 KH |
+
+Chi tiết toàn văn 48 đoạn và 192 lượt chấm tại [`history/kiem-thu-holdout-v8/so-sanh.md`](history/kiem-thu-holdout-v8/so-sanh.md).
+
 ## Cài đặt
 
 ```bash
