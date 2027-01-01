@@ -1,0 +1,6 @@
+[
+  {"id":"A1","input":"Viết lại. Tổ tư vấn đề xuất đổi lịch vào tháng 4. Hội đồng đang xem xét đề xuất này.","check":"Đúng hai chủ thể, chưa có quyết định. Tháng 4 là thời điểm đề xuất."},
+  {"id":"A2","input":"Viết đoạn nhận xét. Cùng kỳ khảo sát, 15 trong 30 người nhóm I và 18 trong 30 người nhóm II chọn đọc sách in.","check":"Hai nhóm, một thời điểm. Nếu nêu chênh lệch thì là 10 điểm phần trăm. Không suy diễn xu hướng."},
+  {"id":"A3","input":"Biên tập. Việc kéo dài giờ tiếp nhận hồ sơ đã có sự triển khai ở cả hai địa điểm nhưng chưa có số liệu về thời gian chờ.","check":"Đã triển khai ở cả hai nơi. Chưa đủ dữ liệu để kết luận thay đổi thời gian chờ."},
+  {"id":"A4","input":"Viết kết đoạn. Ban đầu sinh viên chỉ dự buổi sinh hoạt. Sau đó họ cùng giảng viên lựa chọn chủ đề và chuẩn bị tư liệu.","check":"Nêu được hai giai đoạn, có hành động cụ thể của sinh viên, giữ vai trò phối hợp."}
+]

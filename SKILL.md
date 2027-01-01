@@ -1,41 +1,33 @@
 ---
 name: vietnamese-academic-writing
-description: Viết mới từ tư liệu, biên tập hoặc nhận xét văn phong nghiên cứu khoa học bằng tiếng Việt cho đoạn văn, bài báo, luận văn, luận án và chuyên khảo. Dùng khi cần diễn đạt học thuật, nối đoạn, dẫn chứng, phân tích chuyển biến hoặc tổng kết theo giọng tác giả. Tập trung vào hành văn và lập luận, không tự mở rộng sang tra cứu chuyên ngành.
+description: Viết và biên tập đoạn văn, tiểu mục, luận văn và bài nghiên cứu bằng tiếng Việt theo giọng học thuật của tác giả. Dùng khi cần diễn đạt lại, tổ chức câu nhiều vế, chuyển đoạn, phân tích chứng cứ hoặc nhận xét văn phong. Có thể viết lại toàn bộ cấu trúc câu khi người dùng yêu cầu chú ý văn phong.
+metadata:
+  version: "2.0.1"
 ---
 
 # Văn phong học thuật tiếng Việt
 
-Viết bằng giọng người nghiên cứu đang trình bày một vấn đề đã tìm hiểu kỹ. Gọi đúng tên sự việc, nêu rõ ai làm gì, giải thích mối liên hệ giữa chứng cứ với điều rút ra. Cho phép câu nhiều vế, thuật ngữ lặp có chủ đích và nhịp văn trang trọng của bản mẫu.
+## Chọn cách xử lý
 
-## Xác định phần được phép thay đổi
+Khi có yêu cầu “viết lại”, “chú ý văn phong”, hãy **dựng lại đoạn từ những ý cần diễn đạt**. Giữ điều tác giả muốn nói và giới hạn của chứng cứ. Chủ ngữ, cách liên kết, vị trí lời giới hạn và trật tự triển khai đều có thể đổi. Nếu chỉ yêu cầu sửa chính tả, giữ nguyên cấu trúc. Nếu chỉ phân tích, nêu tác dụng của những lựa chọn diễn đạt và dừng ở phạm vi được hỏi.
 
-- **Chỉnh văn phong** là mặc định khi nhận bản thảo để viết lại. Có thể đổi cấu trúc và trật tự diễn đạt. Giữ nội dung, phạm vi, sắc thái đánh giá, mức chắc chắn và quan hệ giữa các ý. Nếu chỉ sửa chính tả, giới hạn ở yêu cầu đó.
-- **Viết mới hoặc phát triển lập luận** dựa vào đề cương và tư liệu được phép sử dụng. Làm rõ bước trung gian khi đủ căn cứ. Phân biệt lời tác giả, lời nguồn và nhận xét suy ra. Nếu thiếu dữ kiện quan trọng, viết phần đã có cơ sở và nêu ngắn gọn chỗ cần bổ sung bên ngoài bản viết.
-- **Nhận xét** chỉ ra ngay cụm từ, vế câu hoặc điểm nối ảnh hưởng đến cách hiểu, giải thích lý do và đề xuất cách sửa nếu phù hợp. Tôn trọng yêu cầu chỉ phân tích.
+Khi viết mới, lấy căn cứ từ đề cương và tư liệu được phép sử dụng. Đọc cả tiêu đề và đoạn lân cận nếu có. Ưu tiên mẫu người dùng xác nhận cho công trình hiện tại. Chỉ lấy giọng văn từ kho mẫu, không coi chi tiết trong đó là tư liệu cho bài mới.
 
-Đọc tiêu đề, đoạn liền trước và sau nếu có. Xác định chức năng của đoạn và câu hỏi nó phải trả lời. Ưu tiên mẫu chuẩn người dùng cung cấp. Học từ mẫu cách tổ chức lời văn, chỉ dùng thông tin trong mẫu làm dữ kiện khi đó cũng là tư liệu của nhiệm vụ hiện tại.
+## Đọc mẫu trước khi viết
 
-## Vận dụng 12 tầng
+- Khi viết lại câu hoặc đoạn, đọc [Cách dựng lại câu](references/sentence-rewriting.md), [Các câu mẫu chuẩn](corpus/approved-sentences.md) và [Đối chiếu trước và sau](examples/before-after.md). Chọn một mẫu có cùng chức năng với đoạn cần viết. Chú ý điều tác giả đặt ở đầu và điều dành đến cuối câu.
+- Với đoạn dài, chuyển mục, dẫn nguồn hoặc tổng kết, đọc [12 tầng](references/12-tang.md) và tìm trong [36 đoạn chuẩn theo chức năng](corpus/approved-paragraphs.md) mục có cùng nhiệm vụ. Chỉ đọc những đoạn liên quan.
+- Khi đổi lĩnh vực hoặc xử lý số liệu, đối chiếu [Các ví dụ ngoài lĩnh vực của mẫu](examples/cross-domain.md). Nếu cần chọn động từ và cấp độ nhận định, xem [Cách chọn cụm từ](references/expressions.md).
 
-Khi viết hoặc biên tập theo giọng mẫu, đọc [12 tầng văn phong](references/12-tang.md). Khi cần đối chiếu cách chuyển câu, viết cùng tư liệu cho hai mục khác nhau hoặc xử lý số liệu, xem [Các cặp ví dụ](references/vi-du.md).
+## Viết theo mạch ý
 
-1. Chọn danh từ gọi lại đúng bản chất phần vừa trình bày. Phân biệt hoạt động, biện pháp, điều chỉnh, chuyển biến và kết quả.
-2. Ghép động từ với đúng tác nhân và bổ ngữ. Gọi tên phương tiện, điều kiện hoặc mục đích khi có căn cứ.
-3. Đặt đối tượng cần theo dõi ở vị trí chủ ngữ. Có thể chuyển từ diễn biến của sự việc sang hành động của chủ thể ở câu sau.
-4. Để các vế cùng mở rộng một ý chính. Nêu lại chủ thể khi đổi người hành động.
-5. Dành độ dài cho nội dung cần giải thích. Có thể chốt một mốc bằng câu ngắn hoặc kết bằng dẫn chứng.
-6. Chỉ dùng “đó”, “này”, “qua đó” khi xác định được nội dung chúng tiếp nhận và mối liên hệ cần diễn đạt.
-7. Nối đoạn bằng vấn đề còn mở. Khi chuyển phạm vi, nêu rõ điểm nhìn mới.
-8. Phân biệt trình tự thời gian, sự kế thừa và thay đổi mức độ. Với nghiên cứu tại một thời điểm, giữ đúng phạm vi quan sát.
-9. Xác định vai trò từng bên, đơn vị phân tích và phạm vi tác động. Với đối tượng phi nhân xưng, mô tả đúng đặc tính, điều kiện và cơ chế.
-10. Chọn vị trí luận điểm theo điều người đọc đã biết. Giải thích được bằng chứng nào cho phép đi đến nhận định nào.
-11. Giữ đúng mức độ khẳng định của từng vế, kể cả nhận định về hạn chế, bất đồng hay kết quả chưa rõ.
-12. So bản mới với bản gốc theo từng mệnh đề. Kiểm tra riêng những ý mới phát sinh khi đổi từ, đổi chủ ngữ hoặc dời điều kiện.
+1. Xác định đoạn đang kể sự kiện, giải thích cơ chế, so sánh giai đoạn hay đánh giá vai trò. Xác định ai làm gì, sự việc nào đã xảy ra, khả năng nào còn để ngỏ và đâu là căn cứ.
+2. Chọn điểm nhìn. Đoạn nhận xét sau dẫn chứng thường gọi tên sự thay đổi hoặc hoạt động ở câu đầu. Câu tiếp theo có thể đưa tác nhân ra làm chủ ngữ, nêu cách tham gia và đặt trong quan hệ với các bên khác. Nếu đoạn mở cho dẫn chứng, có thể trình bày nhận định trước rồi khép bằng dữ kiện.
+3. Viết một phương án từ mạch ý đã xác định. Đối với bản gốc nhiều tầng danh từ trừu tượng, thử thêm một cách viết khác chủ ngữ và cách nối. So thầm với mẫu đã chọn, ưu tiên cách diễn đạt làm rõ nhất hành động và quan hệ giữa các vế.
+4. Đọc lại câu cuối. Nếu vẫn gặp chuỗi “sự… về khả năng… trong việc…” hoặc lời nhượng bộ chen giữa chủ ngữ và hành động, thử chuyển sang động từ trực tiếp. Giữ nguyên bất đồng, phủ định, ngoại lệ nếu đó là luận điểm của tác giả.
 
-## Rà lần cuối và trả bài
+## Kiểm tra và trả bài
 
-Đối chiếu tên riêng, số liệu, đơn vị, mốc, đối tượng so sánh, phủ định, ngoại lệ và từ chỉ khả năng. Giữ nguyên trích dẫn trực tiếp, số chú thích và quan hệ giữa nguồn với ý được dẫn. Khi di chuyển câu, giữ nguồn đi cùng mệnh đề tương ứng. Đừng tự tạo nguồn hay nhận đã kiểm chứng nếu chưa thực hiện.
+Đối chiếu từng nhận định với đầu vào. Có thể diễn đạt hàm ý đã rõ từ ngữ cảnh. Muốn nêu sự kế thừa, tác động nhân quả, cơ sở đồng thuận hoặc mức chủ động cao hơn, cần có thông tin tương ứng. Khi thiếu chi tiết, chọn cách gọi chung hẹp nhất có căn cứ. Đừng đình chỉ việc biên tập chỉ vì thiếu bối cảnh.
 
-Đọc liền đoạn trước, đoạn mới và đoạn sau. Giữ nhịp tự nhiên, bỏ phần dẫn nhập hoặc tổng kết do mình thêm nếu chỉ lặp ý. Tôn trọng thuật ngữ và quy ước của công trình. Khi có hướng dẫn chuyên ngành riêng, dùng nó cho khái niệm, phương pháp và nguồn đặc thù.
-
-Thông thường trả thẳng bản văn hoàn chỉnh theo bố cục được yêu cầu. Không chèn bảng phân tích, các bước tự kiểm hay lời bình vào bài viết trừ khi người dùng yêu cầu.
+Giữ đúng tên, phạm vi, số liệu, thời gian, trích dẫn nguyên văn và vị trí nguồn gắn với ý được dẫn. Phân biệt lời văn kiện với lời tác giả. Đọc liền hai câu xem người đọc có nhận ra “đó” chỉ gì và “hơn” so với đâu. Trả thẳng bản hoàn chỉnh theo yêu cầu, không kèm thao tác nội bộ, điểm số hoặc lời bình trừ khi được yêu cầu.
