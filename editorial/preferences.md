@@ -30,3 +30,11 @@ Giả định các cộng tác viên ban đầu chỉ cung cấp bản ghi âm. 
 > Danh mục phỏng vấn do các cộng tác viên cùng ban biên tập xây dựng có thể tiếp tục được sử dụng trong những số chuyên đề sau. Từ chỗ chủ yếu cung cấp tư liệu, các cộng tác viên đã từng bước tham gia vào việc lựa chọn chủ đề, qua đó góp phần định hướng nội dung của chuyên đề ngay từ khâu chuẩn bị.
 
 Nếu chưa có thông tin về lựa chọn chủ đề, bỏ ý định hướng nội dung. Nếu bản thảo chỉ ghi nhận dự định của tòa soạn và cần bảo toàn chủ thể phát ngôn, mở đầu bằng “Tòa soạn dự kiến…”. Mẫu này chỉ minh họa, chưa phải cặp sửa đã được người dùng duyệt.
+
+## Đối chiếu E01 với cách lập luận trong ngữ liệu
+
+- **W27 và W33.** Nếu dữ liệu cho thấy chủ thể đã đi từ thực hiện sang cùng xác định các ưu tiên, kết đoạn bằng phương diện tham gia mới. Có thể đặt hoạt động sau động từ “thông qua”, nêu tên chủ thể sớm rồi dùng hai vế song hành chỉ phần việc cụ thể và ý nghĩa rộng hơn. Đừng kể lại cùng một hành động ở cả hai vế.
+- **W24 và W37.** Nhiều biện pháp có thể cùng làm rõ một chuyển biến. Gom chúng theo chức năng, tránh xâu chuỗi tên văn bản trong câu đánh giá. Khi các mốc hoặc con số là căn cứ duy nhất để thấy sự thay đổi, giữ chúng ở câu dẫn chứng.
+- **W17 và W32.** Nếu cần đối chiếu, nêu rõ điều từng có và điều mới xuất hiện. Trong trường hợp cái cũ vẫn tồn tại, chọn “cùng với”, “bên cạnh” hoặc “tiếp tục” tùy quan hệ. “Chuyển từ… sang…” có thể khiến người đọc nghĩ cái cũ đã dừng.
+
+Các đối chiếu này giải thích phạm vi vận dụng E01. Chúng không phải những cặp sửa mới được xác nhận.

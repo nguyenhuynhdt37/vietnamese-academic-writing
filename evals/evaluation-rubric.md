@@ -1,8 +1,15 @@
-# Cách thử khi cập nhật
+# Hai thang điểm độc lập
 
-Chạy từng đề trong phiên sạch cho bản cũ, bản mới và phiên không dùng skill. Không đưa phần check hay bản mẫu đích cho người viết. Đổi thứ tự kết quả nếu chấm mù. Giữ nguyên đầu ra lần đầu.
+Mỗi thang có ba thành phần, tổng tối đa 10. Người chấm văn phong được xem mẫu chuẩn. Người chấm khoa học chỉ xem đề và dữ liệu của đề. Mỗi người chấm riêng, không biết tên phiên bản và không xem phiếu của người khác.
 
-1. Đối chiếu tên, tác nhân, con số, thì, từ phủ định và độ chắc chắn. Đánh dấu riêng mọi ý thêm, bỏ hoặc vượt căn cứ.
-2. Chỉ ra vị trí đã đổi chủ ngữ, nối câu, gọi lại chi tiết và thể hiện quan hệ giữa các bên.
-3. Đánh giá độ gần giọng mẫu riêng với độ trung thành dữ kiện. Nếu thiếu tư liệu để khôi phục ý trong bản chuẩn, nêu rõ.
-4. Ghi rõ trường hợp chưa phân thắng bại, số lần chạy và khả năng ví dụ đã xuất hiện trong kho mẫu. Không dùng một đoạn để suy rộng cho mọi lĩnh vực.
+## Độ giống văn phong chuẩn
+
+Chỉ chấm độ giống văn phong nghiên cứu tiếng Việt của các mẫu bên dưới. Mỗi bản 10 điểm gồm ba điểm thành phần nguyên. (1) Giọng tác giả và cách dùng từ 0–4. (2) Nhịp câu, cú pháp và chuyển ý 0–3. (3) Cách triển khai, chuyển điểm nhìn và khép đoạn giống mẫu cùng chức năng 0–3. Chấm độc lập từng bản, cho bằng điểm khi tương đương. Tối đa khi sát mẫu, trừ một nếu lệch nhẹ, trừ hai nếu lệch rõ, 0 nếu thiếu hẳn. Không thưởng vì trùng chủ đề, độ dài hay chép cụm từ. Không chấm độ chính xác dữ kiện, có nhóm khác chấm riêng. Các nhãn thay đổi theo từng bài. Nhận xét cụ thể điểm phân biệt.
+
+## Chất lượng khoa học
+
+Chỉ chấm chất lượng khoa học so với dữ liệu được cung cấp. Mỗi bản 10 điểm gồm ba điểm thành phần nguyên. (1) Đúng dữ kiện, chủ thể, mốc, phạm vi, trích dẫn 0–4. (2) Quan hệ giữa chứng cứ và nhận định, mức chắc chắn, tránh suy diễn 0–3. (3) Trả lời đúng câu hỏi nghiên cứu, giữ các ý trọng yếu và đối sánh cần thiết 0–3. Đoạn kết được phép lược chi tiết đã có trong ngữ cảnh. Tối đa khi đạt, trừ một nếu sai sót nhẹ, trừ hai nếu sai rõ, 0 nếu thiếu hẳn. Cho bằng điểm khi tương đương. Không chấm sự trôi chảy, nhịp câu hay giống giọng văn. Không bổ sung kiến thức ngoài đề. Nhãn thay đổi theo từng bài. Giải thích cụ thể lỗi hoặc điểm phân biệt.
+
+## Báo cáo
+
+Lưu đầu ra hoàn chỉnh trước khi tạo đề ẩn danh. Đổi nhãn giữa các bài và giữa những người chấm. Đối chiếu lại từng đoạn với bản đã khóa. Báo điểm theo từng bài và trung bình trên mọi bài của từng thang riêng. Báo riêng các đề mới và nêu rõ số lần chạy, mức nhất trí và giới hạn. Không cộng hai thang thành một điểm chung.
