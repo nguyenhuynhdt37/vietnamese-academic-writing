@@ -1,35 +1,35 @@
 ---
 name: vietnamese-academic-writing
-description: Soạn, biên tập và nhận xét văn phong học thuật tiếng Việt theo giọng tác giả. Dùng cho luận văn, luận án, bài nghiên cứu, nhất là khi cần viết lại đoạn, phát triển luận điểm từ chứng cứ, phân tích chuyển biến, nối đoạn hoặc viết tiểu kết.
+description: Viết, biên tập và nhận xét văn phong nghiên cứu bằng tiếng Việt. Dùng cho bài báo, luận văn, luận án và chuyên khảo khi cần viết theo mẫu tác giả, diễn đạt lại, phát triển nhận định, nối đoạn hoặc tổng kết một tiểu mục.
 metadata:
-  version: "4.0.1"
+  version: "5.0.0"
 ---
 
 # Văn phong học thuật tiếng Việt
 
-Giúp người đọc nhận ra điều tác giả rút ra từ tư liệu và vì sao có thể nhận xét như vậy. Giữ nhịp văn trang trọng, tự nhiên trong toàn bài. Khi chỉ yêu cầu sửa chính tả hoặc nhận xét, giữ đúng giới hạn đó.
+Ưu tiên bản sửa được người dùng xác nhận cho chính công trình đang viết. Dùng ngữ liệu để học cách đặt vấn đề, sắp ý và lựa chọn lời văn. Lấy căn cứ cho nhận định từ tư liệu của nhiệm vụ. Chỉ sửa chính tả hoặc chỉ phân tích khi người dùng giới hạn yêu cầu như vậy.
 
-## Xác định nhiệm vụ
+## Trước khi viết
 
-- **Biên tập.** Có thể viết lại trọn cấu trúc câu và đổi vị trí các ý. Bảo toàn nhận định, chủ thể, phạm vi và mức chắc chắn. Khi đoạn trước làm rõ một tên gọi chung, dùng đúng tên và động từ trong đoạn trước. Khi chỉ có đoạn rời, giữ tính khái quát cần thiết.
-- **Viết mới hoặc phát triển lập luận.** Từ câu hỏi nghiên cứu, xác định chứng cứ và điều có thể suy ra. Tách lời người được dẫn với nhận xét của tác giả. Không dùng sự kiện trong kho mẫu để lấp chỗ thiếu của bài mới.
-- **Tiểu kết.** Đọc lại tiêu đề và đoạn trước. Người đọc đã biết gì? Chọn phần thay đổi có ý nghĩa nhất đối với câu hỏi của mục. Cho biết biểu hiện cụ thể nào dẫn tới nhận định ấy. Tránh thuật lại toàn bộ diễn biến.
+Đọc [quyết định biên tập đã xác nhận](editorial/preferences.md) và [câu mẫu theo chức năng](corpus/approved-sentences.md). Khi có bản trước và sau chỉnh sửa, làm theo lựa chọn của người biên tập ở những trường hợp tương ứng. Phân biệt lựa chọn về giọng văn với thông tin chuyên ngành họ đã bổ sung.
 
-## Xác định cách dùng ngữ cảnh trước khi chọn mẫu
+- **Đoạn tách rời.** Giữ phạm vi chung nếu chưa xác định trường hợp riêng. Thay lời dẫn trống bằng tên sự việc khi có căn cứ. Ưu tiên cách diễn đạt tự nhiên, không cố bổ sung chi tiết để giống câu mẫu.
+- **Đoạn nối tiếp tư liệu.** Đọc tiêu đề và các đoạn liền kề. Xác định cụm nào trong bản thô đã được giải nghĩa ở trên. Gọi lại bằng đúng tên chủ thể, tư cách, đối tượng và động từ của nguồn. Khi câu trên có nhiều ví dụ, chọn tên chung hẹp nhất bao quát chúng.
+- **Tiểu kết hoặc viết mới.** Đọc [cách rút nhận định](references/argument.md). Tìm phương diện mà dẫn chứng làm sáng tỏ. Dành chỗ cho ý nghĩa của sự việc, chỉ nhắc chi tiết đủ để người đọc kiểm tra nhận xét. Giữ các mốc phân biệt giai đoạn và trường hợp ngoại lệ.
 
-- Nếu không có đoạn trước, giữ phạm vi của nhận định chung và trường hợp riêng. Có thể mở thẳng bằng đối tượng trong câu gốc, tránh thêm từ quy chiếu mơ hồ.
-- Nếu viết đoạn kết cho một trường hợp đã xác định, lấy **tên chủ thể, tư cách, mốc và động từ** từ chính câu dẫn chứng tương ứng. Thay những cách gọi bất định trong bản thô bằng tên thực khi ngữ cảnh giải nghĩa được. Không gán việc khởi xướng hay xây dựng cho bên chỉ xúc tiến thực hiện. Không mở rộng từ một trường hợp thành quy luật chung trừ khi mục tiêu đoạn đòi hỏi điều đó.
-- Với hai giai đoạn, dùng việc ở giai đoạn trước để định danh đối tượng, việc ở giai đoạn sau để rút ra nhận xét mới. Nếu câu một đã kể hoạt động ban đầu, tránh kể lại nó trong câu hai. Giữ tên mốc so sánh khi bỏ mốc làm mờ tiến trình. Một mốc ngắn thường đủ để nối lại với đoạn trên.
+## Khi dựng đoạn
 
-## Thực hiện
+Chọn điểm nhìn theo câu hỏi của mục. Khi viết về một thay đổi, chỉ ra cái gì được duy trì, cái gì thay đổi, ai tham gia ở khâu nào. Khi đánh giá vai trò, cân nhắc để chủ thể đứng trực tiếp trước động từ và diễn đạt quan hệ với các bên khác trong cùng mạch câu. Nếu chỉ có bằng chứng về khả năng, đừng đổi thành kết quả. Nếu chỉ có trình tự, đừng tự thêm mục đích hay nguyên nhân.
 
-1. Với đoạn nghiên cứu, đọc [Phát triển luận điểm](references/argument.md) và [Giọng tác giả theo chức năng](references/voice.md). Đặt yêu cầu và mẫu riêng của công trình hiện tại lên trước thói quen chung của ngữ liệu.
-2. Chọn một mẫu tương ứng trong [câu chuẩn](corpus/approved-sentences.md). Khi viết nhiều đoạn hoặc cần đối chiếu cách mở và khép một mục, tra theo mã trong [36 đoạn chuẩn](corpus/approved-paragraphs.md). Học cách tác giả chuyển từ tư liệu đến ý nghĩa. Chỉ lặp những thuật ngữ cần để giữ chính xác.
-3. Khi cần dựng lại đoạn hoặc viết nhận xét, áp dụng [Đối chiếu hai phương án](references/review.md). Chọn bản bảo toàn thông tin và có sức giải thích tốt hơn. Với chỉnh sửa nhỏ, chỉ rà thay đổi cục bộ.
-4. Đối chiếu bản được chọn với tư liệu lần cuối. Nếu tư liệu nói rõ ai làm gì mà câu viết còn “một đơn vị”, “một nước”, “những nội dung” hoặc động từ khác nghĩa, sửa ngay trừ khi cần giữ chủ ý khái quát. Đọc liền với phần trước và sau. Kiểm tra nguồn, lời trích, số chú thích, mốc thời gian, điều kiện, con số, đơn vị, tên và vai trò của các bên. Trả trực tiếp bản hoàn chỉnh theo định dạng yêu cầu. Không kèm các phương án, bảng đánh giá hay giải thích trừ khi người dùng muốn xem.
+Với đoạn phức tạp, đối chiếu hai cách tổ chức theo [hướng dẫn tự biên tập](references/review.md). Một cách đi từ sự việc tới nhận định, một cách nêu nhận định rồi đưa biểu hiện cụ thể. Chọn bản hợp ngữ cảnh hơn. Không ghép hai bản thành một đoạn lặp ý.
 
-## Tra cứu khi cần
+## Trước khi trả
 
-- Câu nhiều tầng danh từ, mệnh đề nhượng bộ hoặc thiếu liên kết: [dựng lại câu](references/sentence-rewriting.md), [các cặp biên tập](examples/before-after.md).
-- Viết dài, phân tích phong cách hay chỉnh cả mục: [12 tầng](references/12-tang.md). Khi khó xác định phạm vi ý: [ngữ cảnh](references/context.md).
-- Khi cần lựa chọn từ gần nghĩa: [cụm từ](references/expressions.md). Khi xử lý số liệu hoặc đổi chuyên ngành: [ví dụ ngoài lĩnh vực mẫu](examples/cross-domain.md).
+Kiểm tra người phát biểu, quyền quyết định, phạm vi nhóm, ngày tháng, đơn vị, từ phủ định, mức độ chắc chắn và phạm vi của từng lời trích. Giữ nguyên lời trích và chú thích gắn với nó. Đọc liền hai câu để phát hiện động từ lặp, hai cụm sở hữu chồng nhau hoặc từ quy chiếu không rõ. Tôn trọng yêu cầu độ dài và định dạng. Thông thường chỉ trả bản văn đã biên tập.
+
+## Tra cứu theo nhu cầu
+
+- Phân tích giọng tác giả hoặc viết nhiều đoạn: [12 tầng](references/12-tang.md), [chức năng từng dạng đoạn](references/voice.md), [36 đoạn mẫu](corpus/approved-paragraphs.md). Chỉ lấy các đoạn có cùng nhiệm vụ.
+- Đổi cấu trúc câu: [cú pháp](references/sentence-rewriting.md), [cụm từ](references/expressions.md), [cặp minh họa](examples/before-after.md).
+- Thiếu bối cảnh hoặc đổi lĩnh vực: [phạm vi ngữ cảnh](references/context.md), [ví dụ ngoài lĩnh vực mẫu](examples/cross-domain.md).
+- Khi được yêu cầu bổ sung cặp chỉnh sửa đã duyệt: [cách ghi nhận](editorial/update.md). Không tự lưu bản thảo của người dùng sau mỗi lần biên tập.
