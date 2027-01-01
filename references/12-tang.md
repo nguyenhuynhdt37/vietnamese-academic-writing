@@ -16,15 +16,15 @@ Khi giải thích hệ quả của cả hành động, có thể lấy “Việc
 
 ## 04 · Cú pháp
 
-Một câu có thể đi từ hoàn cảnh qua nhận định chính tới phương thức và phạm vi áp dụng. Thử đọc từng vế với chủ ngữ đầy đủ. Nếu vế sau thuộc tác nhân khác, tách câu hoặc nêu lại tên. “Một mặt… mặt khác…” phân hai phương diện. “Vừa… vừa…” đặt hai chức năng song song. “Nếu… thì…” có thể đối chiếu hai giai đoạn hoặc hai trường hợp trên cùng tiêu chí. Đặt điều kiện sát vế chịu giới hạn, đặc biệt với “chỉ”, “trong số”, “ở nhóm” và “khi”.
+Một câu có thể đi từ hoàn cảnh qua nhận định chính tới phương thức và phạm vi áp dụng, nhưng nên giữ một trục chủ–vị rõ và không quá hai tầng phụ thuộc. Tránh lồng nối tiếp nhiều vế (*trong bối cảnh… nhằm… thông qua… qua đó… đồng thời…*) làm người đọc mất dấu chủ ngữ. Thử đọc từng vế với chủ ngữ đầy đủ; nếu vế sau thuộc tác nhân khác hoặc mở sang bước nhận định riêng, tách câu hoặc nêu lại tên. “Một mặt… mặt khác…” phân hai phương diện. “Vừa… vừa…” đặt hai chức năng song song. “Nếu… thì…” có thể đối chiếu hai giai đoạn hoặc hai trường hợp trên cùng tiêu chí. Đặt điều kiện sát vế chịu giới hạn, đặc biệt với “chỉ”, “trong số”, “ở nhóm” và “khi”.
 
 ## 05 · Nhịp và dấu câu
 
-Giọng mẫu có thể mở gọn, mở rộng ở câu dẫn chứng rồi khép bằng câu giải thích dài hơn. Nếu phần giữa đã liệt kê đầy đủ, câu cuối có thể gom chi tiết thành hai nhóm bằng một nhận định ngắn. Nếu mở bằng luận điểm, con số cuối đoạn có thể đã đủ sức kết. Một câu ngắn đứng riêng giúp phân biệt hai mốc dễ nhầm. Dấu phẩy sau trạng ngữ mở phạm vi, dấu phẩy cuối câu có thể chuyển sang phần giải thích ý nghĩa. Đọc thành tiếng để nhận ra chỗ ngắt làm người đọc gán nhầm hành động.
+Giọng mẫu luân phiên tự nhiên giữa câu gọn định vị và câu phân tầng có chủ đích: có thể mở gọn, mở rộng ở câu dẫn chứng rồi khép bằng câu giải thích dài hơn. Nếu phần giữa đã liệt kê đầy đủ, câu cuối có thể gom chi tiết thành hai nhóm bằng một nhận định ngắn. Nếu mở bằng luận điểm, con số cuối đoạn có thể đã đủ sức kết. Một câu ngắn đứng riêng giúp phân biệt hai mốc dễ nhầm. Tránh mở liên tiếp các câu bằng cùng khuôn từ nối. Dấu phẩy sau trạng ngữ mở phạm vi, dấu phẩy cuối câu có thể chuyển sang phần giải thích ý nghĩa. Đọc thành tiếng để nhận ra chỗ ngắt làm người đọc gán nhầm hành động hoặc chỗ hơi đọc bị đứt do lồng quá nhiều vế.
 
 ## 06 · Liên kết câu
 
-Xác định câu sau giữ gì và bổ sung gì. “Theo đó” triển khai căn cứ vừa dẫn. “Trên cơ sở đó” cho biết nền tảng của bước sau. “Trong bối cảnh đó” có thể nhận cả đoạn trước. “Thông qua đó” chuyển một hoạt động thành phương thức. “Qua đó” thường đưa sang ý nghĩa. “Ở chiều ngược lại” cần một quan hệ có thể đảo chiều. Nếu hai tiền đề cùng có thể là “đó”, nhắc lại tên hoạt động. Đừng để từ nối tạo thêm quan hệ nhân quả.
+Xác định câu sau giữ gì và bổ sung gì. “Theo đó” triển khai căn cứ vừa dẫn. “Trên cơ sở đó” cho biết nền tảng của bước sau. “Trong bối cảnh đó” có thể nhận cả đoạn trước. “Thông qua đó” chuyển một hoạt động thành phương thức. “Qua đó” thường đưa sang ý nghĩa. “Ở chiều ngược lại” cần một quan hệ có thể đảo chiều. Nếu hai tiền đề cùng có thể là “đó”, nhắc lại tên hoạt động. Không lặp hai từ nối cùng quan hệ trong một câu (như *thông qua việc… qua đó… để…*) và không lặp cùng một từ nối mở đầu ở hai câu kề nhau. Đừng để từ nối tạo thêm quan hệ nhân quả.
 
 ## 07 · Liên kết đoạn
 
@@ -36,15 +36,15 @@ Tách ngày công bố, ngày có hiệu lực, giai đoạn triển khai và th
 
 ## 09 · Vai trò, đối tượng và phạm vi
 
-Xác định ai nêu ý tưởng, ai quyết định, ai thực hiện, ai đánh giá và ai chịu tác động. Tách ý kiến của người phát biểu khỏi kết luận của công trình. Khi nhiều bên tham gia, chỉ gọi tên phần việc có căn cứ. Giữ những giới hạn được nguồn nêu, kể cả khác biệt lợi ích. Với thực nghiệm, phân biệt đơn vị được đo, biến tác động, điều kiện kiểm soát và kết quả đo. Với nghiên cứu văn bản, phân biệt tác giả, người kể và người nghiên cứu. Không tự gán ý định cho hiện tượng.
+Xác định ai nêu ý tưởng, ai quyết định, ai thực hiện, ai đánh giá và ai chịu tác động. Tách rạch ròi ba tầng: dẫn chứng thực tế, ý kiến của người phát biểu và kết luận của công trình. Khi nhiều bên tham gia, chỉ gọi tên phần việc có căn cứ. Giữ những giới hạn được nguồn nêu, kể cả khác biệt lợi ích, mẫu số và nhóm con ngoại lệ. Với thực nghiệm, phân biệt đơn vị được đo, biến tác động, điều kiện kiểm soát và kết quả đo. Với nghiên cứu văn bản, phân biệt tác giả, người kể và người nghiên cứu. Không tự gán ý định cho hiện tượng.
 
 ## 10 · Lập luận
 
-Nếu người đọc chưa biết sự kiện, có thể đưa tư liệu trước, chỉ ra đặc điểm chung rồi đánh giá. Nếu cần định hướng cho loạt số liệu, mở bằng một luận điểm có giới hạn và để số liệu giải thích. Nếu đoạn trước đã đủ chứng cứ, dùng câu đầu gọi lại chuyển biến, câu sau rút ý nghĩa đối với đối tượng nghiên cứu. Khi nêu một cơ chế tác động, chỉ rõ khâu trung gian đã được quan sát hoặc được nguồn giải thích. Giữ lại những trường hợp đi ngược xu hướng. Một tổng số toàn hệ thống chưa xác định phần đóng góp của từng biện pháp.
+Ưu tiên khái quát từ chứng cứ thay vì kể lại nối đuôi; gom chi tiết cùng chức năng rồi gọi tên chuyển biến hay thuộc tính mà chúng chứng minh. Tách rõ câu dẫn chứng (cố định sự kiện, số liệu, mốc) khỏi câu nhận định (đọc ý nghĩa, vai trò, giới hạn). Nếu người đọc chưa biết sự kiện, có thể đưa tư liệu trước, chỉ ra đặc điểm chung rồi đánh giá. Nếu cần định hướng cho loạt số liệu, mở bằng một luận điểm có giới hạn và để số liệu giải thích. Nếu đoạn trước đã đủ chứng cứ, dùng câu đầu gọi lại chuyển biến, câu sau rút ý nghĩa đối với đối tượng nghiên cứu. Khi nêu một cơ chế tác động, chỉ rõ khâu trung gian đã được quan sát hoặc được nguồn giải thích. Khi tổng hợp, giữ lại trường hợp đi ngược xu hướng, phần chưa hoàn tất và khác biệt giữa các nguồn; một tổng số toàn hệ thống chưa xác định phần đóng góp của từng biện pháp.
 
 ## 11 · Sắc thái
 
-“Cho thấy” nối dẫn chứng với nhận xét. “Phản ánh” đọc đặc điểm hoặc xu hướng qua biểu hiện. “Thể hiện” đưa đặc tính vào hành động cụ thể. Dùng “góp phần” khi có căn cứ về một phần tác động. Từ này vẫn hàm ý tác động. “Có thể được duy trì” nói về khả năng, còn “có thể thấy hoạt động đã được duy trì” xác nhận hoạt động xảy ra. Giữ nguyên phạm vi của “chưa”, “không”, “chỉ”, “khoảng”, “nhìn chung”. Giữ nhận định mạnh khi nguồn đã xác lập rõ. Không biến hạn chế thực tế thành lời khen hoặc kỳ vọng.
+Giữ chất giọng người viết điềm tĩnh, có điểm nhìn phân tích nhưng tiết chế; tránh sáo ngữ khen ngợi (*vô cùng quan trọng*, *mang ý nghĩa to lớn*, *một cách toàn diện*) và câu rào đón chung chung. “Cho thấy” nối dẫn chứng với nhận xét. “Phản ánh” đọc đặc điểm hoặc xu hướng qua biểu hiện. “Thể hiện” đưa đặc tính vào hành động cụ thể. Dùng “góp phần” khi có căn cứ về một phần tác động. Từ này vẫn hàm ý tác động. “Có thể được duy trì” nói về khả năng, còn “có thể thấy hoạt động đã được duy trì” xác nhận hoạt động xảy ra. Giữ nguyên phạm vi của “chưa”, “không”, “chỉ”, “khoảng”, “nhìn chung”. Giữ nhận định mạnh khi nguồn đã xác lập rõ. Không biến hạn chế thực tế thành lời khen hoặc kỳ vọng.
 
 ## 12 · Chuyển đổi văn phong
 
