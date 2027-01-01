@@ -1,0 +1,4 @@
+interface:
+  display_name: "Văn phong học thuật tiếng Việt"
+  short_description: "Viết và biên tập văn bản nghiên cứu bằng tiếng Việt"
+  default_prompt: "Dùng $vietnamese-academic-writing để biên tập đoạn sau theo văn phong học thuật, giữ nguyên dữ kiện, nguồn dẫn và mức độ nhận định."

@@ -1,0 +1,69 @@
+# Đối chiếu cách viết theo chức năng đoạn
+
+Các tình huống dưới đây là ví dụ giả định để luyện cách diễn đạt. Dữ kiện chỉ dùng trong từng tình huống.
+
+## Cùng tư liệu, hai điểm nhìn
+
+Tư liệu cho biết trong ba năm đầu, thư viện tỉnh tổ chức các đợt luân chuyển sách. Các thư viện huyện ban đầu tiếp nhận sách theo danh mục chung, sau đó đề xuất danh mục theo nhu cầu bạn đọc và cùng thư viện tỉnh xây dựng lịch luân chuyển. Danh mục có thể tiếp tục được sử dụng khi chương trình kết thúc.
+
+**Bản cần biên tập**
+
+> Quá trình đó cho thấy những nội dung được xây dựng trong chương trình có thể có ích về sau. Đóng góp của các thư viện huyện phản ánh sự thay đổi về cách thức tham gia.
+
+**Khi các dẫn chứng đã nằm ở đoạn trước**
+
+> Những điều chỉnh này cho thấy danh mục sách được xây dựng trên cơ sở nhu cầu của bạn đọc ở từng địa phương có thể tiếp tục được sử dụng sau khi chương trình kết thúc. Thông qua việc đề xuất danh mục sách và phối hợp với thư viện tỉnh xây dựng lịch luân chuyển, các thư viện huyện từng bước chủ động hơn trong việc lựa chọn và tổ chức luân chuyển sách.
+
+**Khi cần dẫn vào chứng cứ**
+
+> Trong quá trình thực hiện chương trình luân chuyển sách, các thư viện huyện từng bước chủ động hơn trong việc lựa chọn sách phục vụ bạn đọc. Nếu trong thời gian đầu, các thư viện huyện tiếp nhận sách theo danh mục chung của tỉnh, thì về sau, các thư viện đã căn cứ vào nhu cầu của bạn đọc ở từng địa phương để đề xuất danh mục sách và cùng thư viện tỉnh xây dựng lịch luân chuyển.
+
+Hai đoạn dùng chung phần tư liệu về vai trò. Đoạn đầu còn đánh giá khả năng tiếp nối. Nếu người dùng yêu cầu giữ đủ mọi ý, bổ sung câu về khả năng sử dụng danh mục vào đoạn thứ hai. Khi chỉ nhận hai câu mơ hồ mà thiếu phần tư liệu, không tự điền các chi tiết trên.
+
+## Cùng văn bản, hai tiểu mục
+
+Tư liệu ghi nhà trường ban hành kế hoạch mở rộng giờ đọc vào tháng 8. Từ tháng 9, thư viện mở cửa thêm hai buổi tối mỗi tuần theo kế hoạch. Chưa có số lượt đọc.
+
+**Phần xây dựng kế hoạch**
+
+> Tháng 8, nhà trường ban hành kế hoạch mở rộng thời gian phục vụ bạn đọc. Theo đó, ngoài giờ mở cửa thường lệ, thư viện sẽ phục vụ bạn đọc thêm hai buổi tối mỗi tuần.
+
+**Phần tổ chức thực hiện**
+
+> Trên cơ sở kế hoạch được nhà trường ban hành vào tháng 8, từ tháng 9, thư viện mở cửa thêm hai buổi tối mỗi tuần.
+
+Câu thứ hai đủ cho nhiệm vụ mô tả triển khai. Chưa thể kết luận số người đọc tăng.
+
+## Chỉnh câu giữ nguyên hạn chế
+
+**Gốc**
+
+> Sự khác biệt trong việc tiếp cận tài liệu của hai nhóm vẫn có sự tồn tại dù đã có việc mở rộng thời gian phục vụ.
+
+**Bản sửa**
+
+> Mặc dù thư viện đã kéo dài thời gian phục vụ, giữa hai nhóm bạn đọc vẫn còn sự khác biệt về khả năng tiếp cận tài liệu.
+
+Dùng “thư viện” và “bạn đọc” khi ngữ cảnh xác định rõ hai đối tượng ấy. Giữ nhượng bộ vì hạn chế còn tồn tại chính là nội dung cần nêu.
+
+## Chỉ có số liệu tại một thời điểm
+
+**Tư liệu** Trong đợt khảo sát tháng 5, 36 trong số 60 sinh viên năm thứ nhất và 48 trong số 60 sinh viên năm thứ tư cho biết đã sử dụng kho học liệu số.
+
+**Bản viết**
+
+> Theo kết quả khảo sát tháng 5, trong số 60 sinh viên được hỏi ở mỗi nhóm, có 36 sinh viên năm thứ nhất và 48 sinh viên năm thứ tư cho biết đã sử dụng kho học liệu số. Tỷ lệ này ở nhóm sinh viên năm thứ tư cao hơn nhóm sinh viên năm thứ nhất 20 điểm phần trăm.
+
+Đây là hai nhóm cùng kỳ. Không suy ra từng sinh viên sử dụng học liệu ngày càng thường xuyên. Giữ “cho biết” để phân biệt câu trả lời khảo sát với nhật ký truy cập.
+
+## Mô tả thực nghiệm
+
+**Gốc**
+
+> Kết quả thí nghiệm cho thấy có sự khác nhau về thời gian khô của mẫu ở các điều kiện nhiệt độ được khảo sát. Ở 25 °C mẫu khô sau 90 phút. Ở 35 °C mẫu khô sau 65 phút.
+
+**Bản sửa**
+
+> Trong điều kiện thí nghiệm, thời gian khô của mẫu ở 25 °C là 90 phút, trong khi ở 35 °C, thời gian này là 65 phút.
+
+Chỉ cần đối chiếu hai phép đo. Nếu mục đích là giải thích cơ chế, cần thêm tư liệu về quá trình làm khô.
