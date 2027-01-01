@@ -1,56 +1,64 @@
 # Vietnamese Academic Writing (`vietnamese-academic-writing`)
 
-Agent skill viết, biên tập và phản biện văn phong nghiên cứu khoa học tiếng Việt theo chuẩn **Agent Skills** (Progressive Disclosure), được xây dựng từ phân tích 12 tầng ngữ liệu học thuật thực tế và tinh chỉnh qua 8 thế hệ kiểm thử ẩn danh (`v1.0.0 → v8.2.0`).
+Agent skill viết, biên tập, **khai thác sâu đa tài liệu nguồn (có bộ nhớ đệm chống đọc lặp)** và phản biện văn phong nghiên cứu khoa học tiếng Việt theo chuẩn **Agent Skills** (Progressive Disclosure), phát triển qua 9 thế hệ kiểm thử ẩn danh (`v1.0.0 → v9.0.0`).
+
+## Hai chế độ làm việc (tối ưu ngữ cảnh & token)
+
+- **Chế độ A · Biên tập / viết từ dữ kiện ngắn:** Chạy thẳng lõi `v8.2.0` (chỉ mở `SKILL.md` + `corpus/approved-sentences.md`), không nạp module đọc tài liệu để giữ tối đa độ tự nhiên và kỷ luật chứng cứ.
+- **Chế độ B · Khai thác sâu tài liệu dài / nhiều nguồn (`.docx`, `.pdf`, `.txt`, `.md`):** Tự kích hoạt `references/source-mining.md` + `scripts/source_index.py` với bộ nhớ đệm `.source-cache/`:
+  - Đọc trọn `.docx` gồm **đoạn văn, bảng biểu và toàn bộ footnotes/endnotes** bằng Python chuẩn (không cần cài thư viện ngoài).
+  - Băm **SHA-256** để bỏ qua tệp không đổi; theo dõi khoảng đã đọc/chưa đọc (`read_ranges` / `unread_ranges`).
+  - Lưu **Phiếu khai thác 5 trục cô đọng** (`save-note`, mục tiêu ≤ 30–35% dung lượng gốc; trên `2.2. Kinh tế.docx` 38.829 ký tự rút còn 966 bytes = **tiết kiệm ~97,5% dung lượng nạp lại** ở các lượt sau) và chọn lọc đúng nguồn cần dùng (`show-notes S1 S3`, `--brief`).
+  - Tự kiểm **100% trích dẫn nguyên văn** với `verify-quotes`.
 
 ## Cấu trúc kho lưu trữ
 
 ```text
 .
-├── SKILL.md                   # Hướng dẫn lõi (v8.2.0 — Progressive Disclosure)
+├── SKILL.md                   # Hướng dẫn lõi (v9.0.0 — Progressive Disclosure 2 chế độ)
+├── scripts/
+│   └── source_index.py        # Lập chỉ mục SHA-256, đọc .docx/bảng/footnote, cache phiếu & verify-quotes
 ├── agents/                    # Cấu hình nhận diện skill (Codex / OpenAI)
 ├── corpus/                    # 36 đoạn mẫu chuẩn + 15 câu mẫu trích nguyên văn theo chức năng
-├── editorial/                 # Hồ sơ quyết định biên tập E01 & quy trình cập nhật
-├── references/                # Tài liệu chuyên sâu nạp theo nhu cầu (12 tầng, lập luận, giọng, rà soát...)
+├── editorial/                 # Hồ sơ quyết định biên tập E01 & quy trình cập nhật (E02, E03...)
+├── references/                # source-mining.md, 12-tang.md, argument.md, voice.md, review.md...
 ├── examples/                  # Cặp ví dụ trước/sau và chuyển đổi đa ngành
 ├── evals/                     # Bộ tình huống kiểm thử & 2 thang chấm độc lập
 ├── analysis/                  # Phân tích 12 tầng & tài liệu tách chuyên ngành ASEAN
-├── history/                   # Lịch sử báo cáo, CSV điểm và dữ liệu kiểm thử ẩn danh v2–v8
-├── releases/                  # Gói phát hành .zip từ v1.0.0 đến v8.2.0
+├── history/                   # Lịch sử báo cáo, CSV điểm và dữ liệu kiểm thử ẩn danh v2–v9 + Holdout
+├── releases/                  # Gói phát hành .zip từ v1.0.0 đến v9.0.0
 ├── CHANGELOG.md
 └── README.md
 ```
 
-## Kết quả kiểm thử ẩn danh chốt (`v8.2.0` vs `v4` · `v6` · `v7`)
+## Kết quả kiểm thử ẩn danh
 
-Đánh giá độc lập trên **10 đề toàn diện** (4 đề nén 2 câu khó nhất A–D, 4 đề mới linh hoạt độ dài E–H, đề thực chiến ASEAN có ngữ cảnh W32–W34 I và tiểu kết xuất bản J) với **4 giám khảo ẩn danh độc lập** (2 Văn phong + 2 Khoa học, 160 lượt chấm/vòng, tổng 480 lượt chấm qua 3 vòng `v8.0 → v8.1 → v8.2`, đảo nhãn `W, X, Y, Z` riêng từng bài, hai thang tách biệt không cộng gộp):
+### 1. Kiểm thử đào sâu đa tài liệu (`v9.0.0` vs `v8.2.0` vs Không skill — 4 tệp thật gồm `.docx` có bảng + 5 footnotes)
 
-| Phiên bản | Thang 1 · Văn phong chuẩn (0–10) | Thang 2 · Chất lượng khoa học (0–10) | Ghi chú |
+| Thang đo (2 giám khảo ẩn danh, 0–10) | Không skill | v8.2.0 | **v9.0.0** |
+|---|---:|---:|---:|
+| Thang 1 · Văn phong học thuật | 5,00 | 6,00 | **7,00 (#1)** |
+| Thang 2 · Khoa học & kỷ luật chứng cứ | 9,00 | 9,50 | **10,00 (#1)** |
+| Thang 3 · Độ sâu khai thác & Truy vết nguồn | 9,00 | 8,50 | **10,00 (#1)** |
+
+Chi tiết tại [`history/kiem-thu-v9/so-sanh.md`](history/kiem-thu-v9/so-sanh.md).
+
+### 2. Kiểm chứng Holdout viết/biên tập 100% mới (`H01–H12`, 192 lượt chấm ẩn danh — Chế độ A)
+
+| Phiên bản | Thang 1 · Văn phong chuẩn (0–10) | Thang 2 · Chất lượng khoa học (0–10) | Đối đầu với lõi `v8.2/v9` (VP / KH) |
 |---|---:|---:|---|
-| **v8.2.0** | **8,050 (#1)** | **9,500 (#1)** | Đứng đầu đồng thời cả 2 thang; bộ E–H đạt **10,00 Khoa học**, bài ASEAN có ngữ cảnh I đạt **9,50 Văn phong / 10,00 Khoa học** |
-| v7.0.0 | 7,900 (#2) | 8,350 (#4) | Văn phong tốt nhưng hụt mạnh kỷ luật chứng cứ |
-| v6.0.0 | 5,850 (#3) | 9,250 (#2) | Giữ dữ kiện chắc nhưng thiên về kể nối đuôi và văn dịch/hành chính |
-| v4.0.1 | 5,800 (#4) | 9,100 (#3) | Ổn dữ kiện nhưng nặng khuôn nối ở đề dài và đề 2 câu nén |
+| **Lõi `v8.2.0 / v9.0.0`** | **8,625 (#1)** | **9,875 (#1)** | **10/12 đề đạt 10/10 Khoa học** |
+| v7.0.0 | 7,708 (#2) | 9,375 (#4) | Thua: 8–1–3 VP · 7–4–1 KH |
+| Không dùng skill | 7,417 (#3) | 9,417 (#3) | Thua: 8–1–3 VP · 5–7–0 KH |
+| v4.0.1 | 7,125 (#4) | 9,667 (#2) | Thua: 9–2–1 VP · 4–7–1 KH |
 
-Xem toàn bộ 40 đoạn, nhận xét giám khảo và tiến trình 3 vòng tinh chỉnh tại [`history/kiem-thu-v8/so-sanh.md`](history/kiem-thu-v8/so-sanh.md).
+Chi tiết tại [`history/kiem-thu-holdout-v8/so-sanh.md`](history/kiem-thu-holdout-v8/so-sanh.md) và [`history/kiem-thu-v8/so-sanh.md`](history/kiem-thu-v8/so-sanh.md).
 
-## Kiểm chứng Holdout 100% mới (`H01–H12`, khóa cứng `v8.2.0`)
+## Cài đặt nhanh (cho Agent hoặc người dùng)
 
-Để loại trừ nguy cơ học tủ (overfit) trên tập phát triển, `v8.2.0` (giữ nguyên không chỉnh sửa) được chấm ẩn danh trên **12 đề hoàn toàn mới** phủ 8 dạng viết học thuật (khử giọng AI, dẫn nhập mục, phân tích văn kiện, đối chiếu 2 giai đoạn, số liệu 2 chiều, câu dài + nhượng bộ y tế, tiểu kết 3 đoạn ASEAN, tổng quan trái chiều, sửa nhẹ cục bộ, phân tầng thẩm quyền pháp lý, phê phán sử liệu, thực nghiệm kỹ thuật — 4 giám khảo độc lập, 192 lượt chấm):
-
-| Phiên bản | Thang 1 · Văn phong chuẩn (0–10) | Thang 2 · Chất lượng khoa học (0–10) | Đối đầu với `v8.2.0` (VP / KH) |
-|---|---:|---:|---|
-| **v8.2.0 (khóa cứng)** | **8,625 (#1)** | **9,875 (#1)** | **10/12 bài đạt 10/10 Khoa học** |
-| v7.0.0 | 7,708 (#2) | 9,375 (#4) | Thua `v8.2.0`: 8–1–3 VP · 7–4–1 KH |
-| Không dùng skill | 7,417 (#3) | 9,417 (#3) | Thua `v8.2.0`: 8–1–3 VP · 5–7–0 KH |
-| v4.0.1 | 7,125 (#4) | 9,667 (#2) | Thua `v8.2.0`: 9–2–1 VP · 4–7–1 KH |
-
-Chi tiết toàn văn 48 đoạn và 192 lượt chấm tại [`history/kiem-thu-holdout-v8/so-sanh.md`](history/kiem-thu-holdout-v8/so-sanh.md).
-
-## Cài đặt
-
-```bash
-# Cài trực tiếp vào Codex
-git clone https://github.com/nguyenhuynhdt37/vietnamese-academic-writing.git ~/.codex/skills/vietnamese-academic-writing
-```
-
-Hoặc giải nén gói `releases/vietnamese-academic-writing-v8.zip` vào `~/.codex/skills/`.
+- **Nhờ Agent cài tự động:** Dán link repo này và nhắn Agent: *"Cài skill `vietnamese-academic-writing` từ repo này vào thư mục skills (giữ `SKILL.md`, `scripts/`, `agents/`, `corpus/`, `editorial/`, `evals/`, `examples/`, `references/`)."*
+- **Cài thủ công vào Codex:**
+  ```bash
+  git clone https://github.com/nguyenhuynhdt37/vietnamese-academic-writing.git ~/.codex/skills/vietnamese-academic-writing
+  ```
+- **Hoặc tải trực tiếp gói cài sẵn:** [`releases/vietnamese-academic-writing-v9.zip`](releases/vietnamese-academic-writing-v9.zip) (upload trực tiếp làm Claude Skill hoặc giải nén vào `~/.codex/skills/`).

@@ -1,13 +1,18 @@
 ---
 name: vietnamese-academic-writing
-description: Soạn, biên tập và nhận xét văn phong học thuật tiếng Việt theo giọng tác giả. Dùng cho luận văn, luận án, bài nghiên cứu khi cần biên tập đoạn, khái quát luận điểm từ chứng cứ, phân tích chuyển biến, đối chiếu giai đoạn hoặc viết tiểu kết.
+description: Soạn, biên tập, khai thác sâu tài liệu nguồn và nhận xét văn phong học thuật tiếng Việt theo giọng tác giả. Dùng cho luận văn, luận án, bài nghiên cứu khi cần biên tập đoạn, đọc sâu nhiều tài liệu (.docx/.pdf/.txt) có bộ nhớ đệm chống đọc lặp, khái quát luận điểm từ chứng cứ, đối chiếu giai đoạn hoặc viết tiểu kết.
 metadata:
-  version: "8.2.0"
+  version: "9.0.0"
 ---
 
 # Văn phong học thuật tiếng Việt
 
 Làm rõ điều tác giả rút ra từ tư liệu, căn cứ cho phép nhận xét và ranh giới hiệu lực của nhận xét ấy. Giữ giọng học thuật điềm tĩnh, trang trọng, súc tích và tự nhiên theo mạch công trình hiện tại. Khi chỉ yêu cầu sửa chữ hoặc nhận xét, giữ đúng giới hạn đó.
+
+## Chọn chế độ làm việc (tiết kiệm ngữ cảnh)
+
+- **Chế độ A · Biên tập / viết từ dữ kiện ngắn đã cung cấp:** Chạy thẳng quy trình 3 lượt bên dưới (chỉ mở [câu mẫu theo chức năng](corpus/approved-sentences.md) khi cần; **không** nạp `source-mining.md` hay chạy script lập chỉ mục).
+- **Chế độ B · Khai thác sâu tài liệu (khi người dùng cung cấp 1 hoặc nhiều tệp `.docx`, `.pdf`, `.txt`, `.md`, văn kiện, bảng số liệu hoặc bản thảo dài):** Mở [quy trình khai thác sâu & chống đọc lặp](references/source-mining.md) và dùng `scripts/source_index.py` với bộ nhớ đệm `.source-cache/`. Tuyệt đối không đọc lại toàn văn tài liệu đã lập chỉ mục và không đổi mã băm (SHA-256); ưu tiên đọc phiếu khai thác đã lưu trong `.source-cache/notes/`, chỉ tra cứu hoặc đọc đúng khoảng mục chưa đọc, rồi viết theo 4 nguyên tắc bên dưới và chạy `verify-quotes` kiểm trích dẫn nguyên văn trước khi trả bài.
 
 ## Bốn nguyên tắc cốt lõi
 
@@ -22,12 +27,13 @@ Làm rõ điều tác giả rút ra từ tư liệu, căn cứ cho phép nhận 
 2. **Lượt 2 · Dựng văn theo trục nhận định.** Chọn cấu trúc phù hợp độ dài: với 1–2 cụm chứng cứ dùng `nhận định: dẫn chứng` hoặc `nhận định, vì/bởi...`; với hai giai đoạn nhiều chi tiết dùng `; tuy nhiên,`; với 3–5 câu tách rõ câu luận điểm, câu dẫn chứng và câu giới hạn; với đoạn kết đặt phương thức lên trước và chốt ý nghĩa ở cuối câu 2. Tra 1–2 câu cùng chức năng tại [câu mẫu theo chức năng](corpus/approved-sentences.md) để căn nhịp — không nạp đồng loạt toàn bộ tệp phụ trợ.
 3. **Lượt 3 · Tự kiểm kép (Khoa học × Văn phong).**
    - *Soát khoa học:* rà từng chữ với tư liệu gốc để chặn rơi định từ (*một…*, *khảo sát*), rơi chi tiết nguồn/địa danh/bối cảnh (*sau đợt sơn lại…*), trộn ý kiến cá nhân thành nhận định tác giả, gán quan hệ nối ngoài nguồn, đánh tráo thẩm quyền/thể bị động, bỏ sót một vế loại trừ nhân quả, hoặc thêm *kế thừa* khi thiếu căn cứ.
-   - *Soát văn phong:* đọc thành tiếng kiểm độ thoáng câu 1 (không chồng trạng ngữ, không dồn 4–5 vế sau dấu `:`), kiểm trọng tâm cuối đoạn kết (không kết bằng liệt kê hoạt động hay giọng đáp đề), xóa lặp tên riêng/lặp khuôn rào đón, bỏ khuôn hành chính và từ lệch ngành. Trả trực tiếp bản hoàn chỉnh đúng định dạng yêu cầu; không kèm phương án, bảng chấm hay giải thích trừ khi được hỏi.
+   - *Soát văn phong:* đọc thành tiếng kiểm độ thoáng câu 1 (không chồng trạng ngữ, không dồn 4–5 vế sau dấu `:`), kiểm trọng tâm cuối đoạn kết (không kết bằng liệt kê hoạt động hay giọng đáp đề), xóa lặp tên riêng/lặp khuôn rào đón, bỏ khuôn hành chính và từ lệch ngành. Trả trực tiếp bản hoàn chỉnh đúng định dạng yêu cầu; không kèm phương án, bảng chấm hay giải thích trừ khi người dùng yêu cầu.
 
 ## Tài liệu tra cứu theo nhu cầu
 
 Chỉ mở khi tác vụ thực sự cần:
 
+- Đọc sâu nhiều tài liệu (`.docx`/`.pdf`/`.txt`), quản lý bộ nhớ đệm `.source-cache/` và kiểm trích dẫn nguyên văn: [khai thác sâu tài liệu](references/source-mining.md), `scripts/source_index.py`.
 - Tính kế thừa, vai trò trong công việc chung hoặc đổi điểm nhìn đoạn kết: [lựa chọn biên tập E01](editorial/preferences.md).
 - Nâng tầng khái quát hoặc chọn tổ chức đoạn theo chức năng: [Phát triển luận điểm](references/argument.md), [Giọng tác giả theo chức năng](references/voice.md).
 - Mục dài, chỉnh nhiều đoạn liên tiếp hoặc phân tích 12 tầng: [36 đoạn chuẩn](corpus/approved-paragraphs.md), [12 tầng](references/12-tang.md), [ngữ cảnh](references/context.md).
